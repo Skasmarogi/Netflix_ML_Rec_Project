@@ -1,0 +1,23 @@
+# 🎬 Netflix Movie Recommendation App
+
+An interactive machine learning web app built with Python and Streamlit that recommends Netflix movies and TV shows based on content similarity.
+
+# 💡 How It Works
+The app uses TF-IDF vectorization and cosine similarity to compare shows by description, cast, and genre. Users can input a title to receive 5 similar recommendations instantly.
+
+# 🧰 Tech Stack
+- Python
+- Streamlit
+- scikit-learn
+- pandas
+- kagglehub
+
+# 📊 Dataset
+Netflix titles dataset from [Kaggle](https://www.kaggle.com/datasets/shivamb/netflix-shows).
+
+# 🚀 Live App
+👉 [Launch on Streamlit](https://netflix-ml-rec-project-shane.streamlit.app)
+
+---
+
+Built by Shane Kasmarogi, MSBA Student at Loyola University Chicago.
