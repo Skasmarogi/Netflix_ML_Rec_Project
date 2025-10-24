@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.kagglehub/
+.cache/
+.DS_Store
+.env
